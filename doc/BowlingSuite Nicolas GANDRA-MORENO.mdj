@@ -1,7 +1,7 @@
 {
 	"_type": "Project",
 	"_id": "AAAAAAFF+h6SjaM2Hec=",
-	"name": "Untitled",
+	"name": "Bowling multijoueurs",
 	"ownedElements": [
 		{
 			"_type": "UMLModel",
@@ -17,7 +17,7 @@
 					"_parent": {
 						"$ref": "AAAAAAFF+qBWK6M3Z8Y="
 					},
-					"name": "Main",
+					"name": "Bowling multijoueurs",
 					"defaultDiagram": true,
 					"ownedViews": [
 						{
@@ -65,7 +65,7 @@
 											"parentStyle": true,
 											"left": 21,
 											"top": 30,
-											"width": 695,
+											"width": 1239,
 											"height": 13,
 											"text": "bowling"
 										},
@@ -106,7 +106,7 @@
 									"parentStyle": true,
 									"left": 16,
 									"top": 23,
-									"width": 705,
+									"width": 1249,
 									"height": 25,
 									"stereotypeLabel": {
 										"$ref": "AAAAAAGTWH5EdMwzk7Y="
@@ -131,6 +131,12 @@
 								},
 								{
 									"$ref": "AAAAAAGL3hN+x1xjq/I="
+								},
+								{
+									"$ref": "JBtUOUmnSb6qo2bQBo0lgg=="
+								},
+								{
+									"$ref": "h07W8AR9Rrut/6kSCDKdUg=="
 								}
 							],
 							"fillColor": "#D8FFEB",
@@ -139,7 +145,7 @@
 							"containerChangeable": true,
 							"left": 16,
 							"top": 8,
-							"width": 704,
+							"width": 1248,
 							"height": 632,
 							"nameCompartment": {
 								"$ref": "AAAAAAGTWH5EdMwyK+Y="
@@ -2684,6 +2690,992 @@
 							"templateParameterCompartment": {
 								"$ref": "AAAAAAGL3hN+x1xsSMI="
 							}
+						},
+						{
+							"_type": "UMLAssociationView",
+							"_id": "gp81THrYTcOvo6u28gRTOw==",
+							"_parent": {
+								"$ref": "AAAAAAFF+qBtyKM79qY="
+							},
+							"model": {
+								"$ref": "7SZO8OxvRPWNlcWwno11mA=="
+							},
+							"subViews": [
+								{
+									"_type": "EdgeLabelView",
+									"_id": "Z20NAGdHQq6POsjNdSPnXQ==",
+									"_parent": {
+										"$ref": "gp81THrYTcOvo6u28gRTOw=="
+									},
+									"model": {
+										"$ref": "7SZO8OxvRPWNlcWwno11mA=="
+									},
+									"visible": false,
+									"font": "Arial;13;0",
+									"parentStyle": false,
+									"left": 574,
+									"top": 121,
+									"height": 13,
+									"alpha": 1.5707963267948966,
+									"distance": 15,
+									"hostEdge": {
+										"$ref": "gp81THrYTcOvo6u28gRTOw=="
+									},
+									"edgePosition": 1
+								},
+								{
+									"_type": "EdgeLabelView",
+									"_id": "JqSKcB/eQwG+MJ27IbpWNg==",
+									"_parent": {
+										"$ref": "gp81THrYTcOvo6u28gRTOw=="
+									},
+									"model": {
+										"$ref": "7SZO8OxvRPWNlcWwno11mA=="
+									},
+									"visible": null,
+									"font": "Arial;13;0",
+									"parentStyle": false,
+									"left": 574,
+									"top": 136,
+									"height": 13,
+									"alpha": 1.5707963267948966,
+									"distance": 30,
+									"hostEdge": {
+										"$ref": "gp81THrYTcOvo6u28gRTOw=="
+									},
+									"edgePosition": 1
+								},
+								{
+									"_type": "EdgeLabelView",
+									"_id": "F3AYGnEBSOelZ4MJhbg7GA==",
+									"_parent": {
+										"$ref": "gp81THrYTcOvo6u28gRTOw=="
+									},
+									"model": {
+										"$ref": "7SZO8OxvRPWNlcWwno11mA=="
+									},
+									"visible": false,
+									"font": "Arial;13;0",
+									"parentStyle": false,
+									"left": 575,
+									"top": 92,
+									"height": 13,
+									"alpha": -1.5707963267948966,
+									"distance": 15,
+									"hostEdge": {
+										"$ref": "gp81THrYTcOvo6u28gRTOw=="
+									},
+									"edgePosition": 1
+								},
+								{
+									"_type": "EdgeLabelView",
+									"_id": "n3UYlH1YSLCuNBAKX67ubw==",
+									"_parent": {
+										"$ref": "gp81THrYTcOvo6u28gRTOw=="
+									},
+									"model": {
+										"$ref": "G/HT68/cSRK2McA0hVC1nw=="
+									},
+									"visible": false,
+									"font": "Arial;13;0",
+									"parentStyle": false,
+									"left": 732,
+									"top": 125,
+									"height": 13,
+									"alpha": 0.5235987755982988,
+									"distance": 30,
+									"hostEdge": {
+										"$ref": "gp81THrYTcOvo6u28gRTOw=="
+									},
+									"edgePosition": 2
+								},
+								{
+									"_type": "EdgeLabelView",
+									"_id": "Q+5OiOuKRa6YV1F27dzRrQ==",
+									"_parent": {
+										"$ref": "gp81THrYTcOvo6u28gRTOw=="
+									},
+									"model": {
+										"$ref": "G/HT68/cSRK2McA0hVC1nw=="
+									},
+									"visible": false,
+									"font": "Arial;13;0",
+									"parentStyle": false,
+									"left": 730,
+									"top": 138,
+									"height": 13,
+									"alpha": 0.7853981633974483,
+									"distance": 40,
+									"hostEdge": {
+										"$ref": "gp81THrYTcOvo6u28gRTOw=="
+									},
+									"edgePosition": 2
+								},
+								{
+									"_type": "EdgeLabelView",
+									"_id": "vou8f8e4SvC+O+wkz/8RKQ==",
+									"_parent": {
+										"$ref": "gp81THrYTcOvo6u28gRTOw=="
+									},
+									"model": {
+										"$ref": "G/HT68/cSRK2McA0hVC1nw=="
+									},
+									"font": "Arial;13;0",
+									"parentStyle": false,
+									"left": 734,
+									"top": 98,
+									"width": 7.22998046875,
+									"height": 13,
+									"alpha": -0.5235987755982988,
+									"distance": 25,
+									"hostEdge": {
+										"$ref": "gp81THrYTcOvo6u28gRTOw=="
+									},
+									"edgePosition": 2,
+									"text": "1"
+								},
+								{
+									"_type": "EdgeLabelView",
+									"_id": "QdzrOL78TqKdQQ28Y3Q/mA==",
+									"_parent": {
+										"$ref": "gp81THrYTcOvo6u28gRTOw=="
+									},
+									"model": {
+										"$ref": "2T16AGMpSdi6p3zTcvX9cA=="
+									},
+									"visible": false,
+									"font": "Arial;13;0",
+									"parentStyle": false,
+									"left": 416,
+									"top": 119,
+									"height": 13,
+									"alpha": -0.5235987755982988,
+									"distance": 30,
+									"hostEdge": {
+										"$ref": "gp81THrYTcOvo6u28gRTOw=="
+									}
+								},
+								{
+									"_type": "EdgeLabelView",
+									"_id": "IGK12pefRIutFfzjBzgmpQ==",
+									"_parent": {
+										"$ref": "gp81THrYTcOvo6u28gRTOw=="
+									},
+									"model": {
+										"$ref": "2T16AGMpSdi6p3zTcvX9cA=="
+									},
+									"visible": false,
+									"font": "Arial;13;0",
+									"parentStyle": false,
+									"left": 418,
+									"top": 132,
+									"height": 13,
+									"alpha": -0.7853981633974483,
+									"distance": 40,
+									"hostEdge": {
+										"$ref": "gp81THrYTcOvo6u28gRTOw=="
+									}
+								},
+								{
+									"_type": "EdgeLabelView",
+									"_id": "WmPUhYKnR92pmma/iN0c/g==",
+									"_parent": {
+										"$ref": "gp81THrYTcOvo6u28gRTOw=="
+									},
+									"model": {
+										"$ref": "2T16AGMpSdi6p3zTcvX9cA=="
+									},
+									"font": "Arial;13;0",
+									"parentStyle": false,
+									"left": 392,
+									"top": 91,
+									"width": 19.5126953125,
+									"height": 13,
+									"alpha": -5.3680848450402845,
+									"distance": 16.401219466856727,
+									"hostEdge": {
+										"$ref": "gp81THrYTcOvo6u28gRTOw=="
+									},
+									"text": "0..*"
+								},
+								{
+									"_type": "UMLQualifierCompartmentView",
+									"_id": "gKWYODGGSAOQKhYt8JMKOw==",
+									"_parent": {
+										"$ref": "gp81THrYTcOvo6u28gRTOw=="
+									},
+									"model": {
+										"$ref": "G/HT68/cSRK2McA0hVC1nw=="
+									},
+									"visible": false,
+									"font": "Arial;13;0",
+									"parentStyle": true,
+									"left": 216,
+									"top": -1536,
+									"width": 10,
+									"height": 10
+								},
+								{
+									"_type": "UMLQualifierCompartmentView",
+									"_id": "QrGIS++NRcaNeYCdaMDO/g==",
+									"_parent": {
+										"$ref": "gp81THrYTcOvo6u28gRTOw=="
+									},
+									"model": {
+										"$ref": "2T16AGMpSdi6p3zTcvX9cA=="
+									},
+									"visible": false,
+									"font": "Arial;13;0",
+									"parentStyle": true,
+									"left": 216,
+									"top": -1536,
+									"width": 10,
+									"height": 10
+								}
+							],
+							"font": "Arial;13;0",
+							"parentStyle": false,
+							"head": {
+								"$ref": "AAAAAAGL3hL1lVwP2eg="
+							},
+							"tail": {
+								"$ref": "JBtUOUmnSb6qo2bQBo0lgg=="
+							},
+							"lineStyle": 1,
+							"points": "759:117;391:110",
+							"showVisibility": true,
+							"showProperty": false,
+							"nameLabel": {
+								"$ref": "Z20NAGdHQq6POsjNdSPnXQ=="
+							},
+							"stereotypeLabel": {
+								"$ref": "JqSKcB/eQwG+MJ27IbpWNg=="
+							},
+							"propertyLabel": {
+								"$ref": "F3AYGnEBSOelZ4MJhbg7GA=="
+							},
+							"showEndOrder": "hide",
+							"tailRoleNameLabel": {
+								"$ref": "n3UYlH1YSLCuNBAKX67ubw=="
+							},
+							"tailPropertyLabel": {
+								"$ref": "Q+5OiOuKRa6YV1F27dzRrQ=="
+							},
+							"tailMultiplicityLabel": {
+								"$ref": "vou8f8e4SvC+O+wkz/8RKQ=="
+							},
+							"headRoleNameLabel": {
+								"$ref": "QdzrOL78TqKdQQ28Y3Q/mA=="
+							},
+							"headPropertyLabel": {
+								"$ref": "IGK12pefRIutFfzjBzgmpQ=="
+							},
+							"headMultiplicityLabel": {
+								"$ref": "WmPUhYKnR92pmma/iN0c/g=="
+							},
+							"tailQualifiersCompartment": {
+								"$ref": "gKWYODGGSAOQKhYt8JMKOw=="
+							},
+							"headQualifiersCompartment": {
+								"$ref": "QrGIS++NRcaNeYCdaMDO/g=="
+							}
+						},
+						{
+							"_type": "UMLInterfaceRealizationView",
+							"_id": "cmZVPc/2RMWS+DvkMIoJMQ==",
+							"_parent": {
+								"$ref": "AAAAAAFF+qBtyKM79qY="
+							},
+							"model": {
+								"$ref": "ts4pcqzoRGm0AH22udNMcg=="
+							},
+							"subViews": [
+								{
+									"_type": "EdgeLabelView",
+									"_id": "IKRO9AD/RGGUOqr0sOunkA==",
+									"_parent": {
+										"$ref": "cmZVPc/2RMWS+DvkMIoJMQ=="
+									},
+									"model": {
+										"$ref": "ts4pcqzoRGm0AH22udNMcg=="
+									},
+									"visible": false,
+									"font": "Arial;13;0",
+									"parentStyle": false,
+									"left": 1011,
+									"top": 265,
+									"height": 13,
+									"alpha": 1.5707963267948966,
+									"distance": 15,
+									"hostEdge": {
+										"$ref": "cmZVPc/2RMWS+DvkMIoJMQ=="
+									},
+									"edgePosition": 1
+								},
+								{
+									"_type": "EdgeLabelView",
+									"_id": "JQsSVd4PQDC++2zEnEtPkw==",
+									"_parent": {
+										"$ref": "cmZVPc/2RMWS+DvkMIoJMQ=="
+									},
+									"model": {
+										"$ref": "ts4pcqzoRGm0AH22udNMcg=="
+									},
+									"visible": null,
+									"font": "Arial;13;0",
+									"parentStyle": false,
+									"left": 1026,
+									"top": 265,
+									"height": 13,
+									"alpha": 1.5707963267948966,
+									"distance": 30,
+									"hostEdge": {
+										"$ref": "cmZVPc/2RMWS+DvkMIoJMQ=="
+									},
+									"edgePosition": 1
+								},
+								{
+									"_type": "EdgeLabelView",
+									"_id": "EDBvEVYiSXWvz3sQcsY03w==",
+									"_parent": {
+										"$ref": "cmZVPc/2RMWS+DvkMIoJMQ=="
+									},
+									"model": {
+										"$ref": "ts4pcqzoRGm0AH22udNMcg=="
+									},
+									"visible": false,
+									"font": "Arial;13;0",
+									"parentStyle": false,
+									"left": 982,
+									"top": 266,
+									"height": 13,
+									"alpha": -1.5707963267948966,
+									"distance": 15,
+									"hostEdge": {
+										"$ref": "cmZVPc/2RMWS+DvkMIoJMQ=="
+									},
+									"edgePosition": 1
+								}
+							],
+							"font": "Arial;13;0",
+							"parentStyle": false,
+							"head": {
+								"$ref": "h07W8AR9Rrut/6kSCDKdUg=="
+							},
+							"tail": {
+								"$ref": "JBtUOUmnSb6qo2bQBo0lgg=="
+							},
+							"lineStyle": 1,
+							"points": "997:195;997:349",
+							"showVisibility": true,
+							"showProperty": false,
+							"nameLabel": {
+								"$ref": "IKRO9AD/RGGUOqr0sOunkA=="
+							},
+							"stereotypeLabel": {
+								"$ref": "JQsSVd4PQDC++2zEnEtPkw=="
+							},
+							"propertyLabel": {
+								"$ref": "EDBvEVYiSXWvz3sQcsY03w=="
+							}
+						},
+						{
+							"_type": "UMLClassView",
+							"_id": "JBtUOUmnSb6qo2bQBo0lgg==",
+							"_parent": {
+								"$ref": "AAAAAAFF+qBtyKM79qY="
+							},
+							"model": {
+								"$ref": "zphmVi3iSu2zK+eYEA70Vw=="
+							},
+							"subViews": [
+								{
+									"_type": "UMLNameCompartmentView",
+									"_id": "AYqMh79YQRWY1w4WBiDncw==",
+									"_parent": {
+										"$ref": "JBtUOUmnSb6qo2bQBo0lgg=="
+									},
+									"model": {
+										"$ref": "zphmVi3iSu2zK+eYEA70Vw=="
+									},
+									"subViews": [
+										{
+											"_type": "LabelView",
+											"_id": "jjL8SPqVTgG58pdDvutuNA==",
+											"_parent": {
+												"$ref": "AYqMh79YQRWY1w4WBiDncw=="
+											},
+											"visible": false,
+											"fillColor": "#FFEBD8",
+											"font": "Arial;13;0",
+											"parentStyle": true,
+											"left": 765,
+											"top": 53,
+											"width": 466,
+											"height": 13
+										},
+										{
+											"_type": "LabelView",
+											"_id": "KnEs3sy+RP2KzIsQtMm08A==",
+											"_parent": {
+												"$ref": "AYqMh79YQRWY1w4WBiDncw=="
+											},
+											"fillColor": "#FFEBD8",
+											"font": "Arial;13;1",
+											"parentStyle": true,
+											"left": 765,
+											"top": 55,
+											"width": 466,
+											"height": 13,
+											"text": "PartieMultiJoueurs"
+										},
+										{
+											"_type": "LabelView",
+											"_id": "8SoOhSFjSfOKKoF3Qg6srQ==",
+											"_parent": {
+												"$ref": "AYqMh79YQRWY1w4WBiDncw=="
+											},
+											"visible": false,
+											"fillColor": "#FFEBD8",
+											"font": "Arial;13;0",
+											"parentStyle": true,
+											"left": 765,
+											"top": 48,
+											"width": 466,
+											"height": 13,
+											"text": "(from bowling)"
+										},
+										{
+											"_type": "LabelView",
+											"_id": "3q+NIbLVRs2bAxHn2NrXlA==",
+											"_parent": {
+												"$ref": "AYqMh79YQRWY1w4WBiDncw=="
+											},
+											"visible": false,
+											"fillColor": "#FFEBD8",
+											"font": "Arial;13;0",
+											"parentStyle": true,
+											"left": 765,
+											"top": 48,
+											"width": 466,
+											"height": 13
+										}
+									],
+									"fillColor": "#FFEBD8",
+									"font": "Arial;13;0",
+									"parentStyle": true,
+									"left": 760,
+									"top": 48,
+									"width": 476,
+									"height": 25,
+									"stereotypeLabel": {
+										"$ref": "jjL8SPqVTgG58pdDvutuNA=="
+									},
+									"nameLabel": {
+										"$ref": "KnEs3sy+RP2KzIsQtMm08A=="
+									},
+									"namespaceLabel": {
+										"$ref": "8SoOhSFjSfOKKoF3Qg6srQ=="
+									},
+									"propertyLabel": {
+										"$ref": "3q+NIbLVRs2bAxHn2NrXlA=="
+									}
+								},
+								{
+									"_type": "UMLAttributeCompartmentView",
+									"_id": "c/ANmkI1RsyvFRXVB6C3Dw==",
+									"_parent": {
+										"$ref": "JBtUOUmnSb6qo2bQBo0lgg=="
+									},
+									"model": {
+										"$ref": "zphmVi3iSu2zK+eYEA70Vw=="
+									},
+									"subViews": [
+										{
+											"_type": "UMLAttributeView",
+											"_id": "I6lddZE0QYK6uVW1LhRpeg==",
+											"_parent": {
+												"$ref": "c/ANmkI1RsyvFRXVB6C3Dw=="
+											},
+											"model": {
+												"$ref": "WqhB6e5vRnG4Fbg9PcHxBw=="
+											},
+											"fillColor": "#FFEBD8",
+											"font": "Arial;13;0",
+											"parentStyle": true,
+											"left": 765,
+											"top": 78,
+											"width": 466,
+											"height": 13,
+											"text": "-nomsDesJoueurs: String[]",
+											"horizontalAlignment": 0
+										},
+										{
+											"_type": "UMLAttributeView",
+											"_id": "DHHV/OJSR3Ca/kuCqKKdeA==",
+											"_parent": {
+												"$ref": "c/ANmkI1RsyvFRXVB6C3Dw=="
+											},
+											"model": {
+												"$ref": "p7qXFgi6RbK62dCB5gw/pA=="
+											},
+											"fillColor": "#FFEBD8",
+											"font": "Arial;13;0",
+											"parentStyle": true,
+											"left": 765,
+											"top": 93,
+											"width": 466,
+											"height": 13,
+											"text": "-parties: List<PartieMonoJoueur>",
+											"horizontalAlignment": 0
+										},
+										{
+											"_type": "UMLAttributeView",
+											"_id": "9Oh5tJo7Q0Ci/odWnLct8w==",
+											"_parent": {
+												"$ref": "c/ANmkI1RsyvFRXVB6C3Dw=="
+											},
+											"model": {
+												"$ref": "QKpVFJXZRhSSqS1a35LVqg=="
+											},
+											"fillColor": "#FFEBD8",
+											"font": "Arial;13;0",
+											"parentStyle": true,
+											"left": 765,
+											"top": 108,
+											"width": 466,
+											"height": 13,
+											"text": "-indiceJoueurCourant: int",
+											"horizontalAlignment": 0
+										}
+									],
+									"fillColor": "#FFEBD8",
+									"font": "Arial;13;0",
+									"parentStyle": true,
+									"left": 760,
+									"top": 73,
+									"width": 476,
+									"height": 53
+								},
+								{
+									"_type": "UMLOperationCompartmentView",
+									"_id": "9bEGCDCAS2+tHEqt31syEg==",
+									"_parent": {
+										"$ref": "JBtUOUmnSb6qo2bQBo0lgg=="
+									},
+									"model": {
+										"$ref": "zphmVi3iSu2zK+eYEA70Vw=="
+									},
+									"subViews": [
+										{
+											"_type": "UMLOperationView",
+											"_id": "LeG5ZVjWQDWUY8k4k0ZtuQ==",
+											"_parent": {
+												"$ref": "9bEGCDCAS2+tHEqt31syEg=="
+											},
+											"model": {
+												"$ref": "hlmaLrnuTqeRvp8K0M80NQ=="
+											},
+											"fillColor": "#FFEBD8",
+											"font": "Arial;13;0",
+											"parentStyle": true,
+											"left": 765,
+											"top": 131,
+											"width": 466,
+											"height": 13,
+											"text": "+demarreNouvellePartie(nomsDesJoueurs: String[]): String",
+											"horizontalAlignment": 0
+										},
+										{
+											"_type": "UMLOperationView",
+											"_id": "hdQfKvIyQF2wj1cuLhV6vg==",
+											"_parent": {
+												"$ref": "9bEGCDCAS2+tHEqt31syEg=="
+											},
+											"model": {
+												"$ref": "RsL2n62nQWOqDVXn4I8OqQ=="
+											},
+											"fillColor": "#FFEBD8",
+											"font": "Arial;13;0",
+											"parentStyle": true,
+											"left": 765,
+											"top": 146,
+											"width": 466,
+											"height": 13,
+											"text": "+enregistreLancer(nombreDeQuillesAbattues: int): String",
+											"horizontalAlignment": 0
+										},
+										{
+											"_type": "UMLOperationView",
+											"_id": "PUkFOvxHTcOWX2dP/SHtlw==",
+											"_parent": {
+												"$ref": "9bEGCDCAS2+tHEqt31syEg=="
+											},
+											"model": {
+												"$ref": "dauMqOvSTaeGFl+xLlQqVA=="
+											},
+											"fillColor": "#FFEBD8",
+											"font": "Arial;13;0",
+											"parentStyle": true,
+											"left": 765,
+											"top": 161,
+											"width": 466,
+											"height": 13,
+											"text": "+scorePour(nomDuJoueur: String): int",
+											"horizontalAlignment": 0
+										},
+										{
+											"_type": "UMLOperationView",
+											"_id": "wkETjdHPR2WUUmtkdRM3Ww==",
+											"_parent": {
+												"$ref": "9bEGCDCAS2+tHEqt31syEg=="
+											},
+											"model": {
+												"$ref": "HTZbX9zTTn6lUEtcZUU/zA=="
+											},
+											"fillColor": "#FFEBD8",
+											"font": "Arial;13;0",
+											"parentStyle": true,
+											"left": 765,
+											"top": 176,
+											"width": 466,
+											"height": 13,
+											"text": "-prochainTir(): String",
+											"horizontalAlignment": 0
+										}
+									],
+									"fillColor": "#FFEBD8",
+									"font": "Arial;13;0",
+									"parentStyle": true,
+									"left": 760,
+									"top": 126,
+									"width": 476,
+									"height": 68
+								},
+								{
+									"_type": "UMLReceptionCompartmentView",
+									"_id": "y830PPjbQiO0BXjNNb2Yiw==",
+									"_parent": {
+										"$ref": "JBtUOUmnSb6qo2bQBo0lgg=="
+									},
+									"model": {
+										"$ref": "zphmVi3iSu2zK+eYEA70Vw=="
+									},
+									"visible": false,
+									"fillColor": "#FFEBD8",
+									"font": "Arial;13;0",
+									"parentStyle": true,
+									"left": 760,
+									"top": 194,
+									"width": 10,
+									"height": 10
+								},
+								{
+									"_type": "UMLTemplateParameterCompartmentView",
+									"_id": "d4s6DUPNS1aOxJh8slv8ew==",
+									"_parent": {
+										"$ref": "JBtUOUmnSb6qo2bQBo0lgg=="
+									},
+									"model": {
+										"$ref": "zphmVi3iSu2zK+eYEA70Vw=="
+									},
+									"visible": false,
+									"fillColor": "#FFEBD8",
+									"font": "Arial;13;0",
+									"parentStyle": true,
+									"left": 760,
+									"top": 194,
+									"width": 10,
+									"height": 10
+								}
+							],
+							"containerView": {
+								"$ref": "AAAAAAGTWH5Ec8wxj6w="
+							},
+							"fillColor": "#FFEBD8",
+							"font": "Arial;13;0",
+							"parentStyle": false,
+							"containerChangeable": true,
+							"left": 760,
+							"top": 48,
+							"width": 475,
+							"height": 146,
+							"showProperty": false,
+							"nameCompartment": {
+								"$ref": "AYqMh79YQRWY1w4WBiDncw=="
+							},
+							"attributeCompartment": {
+								"$ref": "c/ANmkI1RsyvFRXVB6C3Dw=="
+							},
+							"operationCompartment": {
+								"$ref": "9bEGCDCAS2+tHEqt31syEg=="
+							},
+							"receptionCompartment": {
+								"$ref": "y830PPjbQiO0BXjNNb2Yiw=="
+							},
+							"templateParameterCompartment": {
+								"$ref": "d4s6DUPNS1aOxJh8slv8ew=="
+							}
+						},
+						{
+							"_type": "UMLInterfaceView",
+							"_id": "h07W8AR9Rrut/6kSCDKdUg==",
+							"_parent": {
+								"$ref": "AAAAAAFF+qBtyKM79qY="
+							},
+							"model": {
+								"$ref": "vJ7rBAhBRoa6gtMQeEgsKQ=="
+							},
+							"subViews": [
+								{
+									"_type": "UMLNameCompartmentView",
+									"_id": "Yi9GXIygQxSb2GL796y9aA==",
+									"_parent": {
+										"$ref": "h07W8AR9Rrut/6kSCDKdUg=="
+									},
+									"model": {
+										"$ref": "vJ7rBAhBRoa6gtMQeEgsKQ=="
+									},
+									"subViews": [
+										{
+											"_type": "LabelView",
+											"_id": "pMeepZtCQIS7ka/CvPbQyQ==",
+											"_parent": {
+												"$ref": "Yi9GXIygQxSb2GL796y9aA=="
+											},
+											"fillColor": "#FFEBD8",
+											"font": "Arial;13;0",
+											"parentStyle": true,
+											"left": 765,
+											"top": 355,
+											"width": 466,
+											"height": 13,
+											"text": "«interface»"
+										},
+										{
+											"_type": "LabelView",
+											"_id": "xCPxVCPAQbmVLRuqr5sE5A==",
+											"_parent": {
+												"$ref": "Yi9GXIygQxSb2GL796y9aA=="
+											},
+											"fillColor": "#FFEBD8",
+											"font": "Arial;13;1",
+											"parentStyle": true,
+											"left": 765,
+											"top": 370,
+											"width": 466,
+											"height": 13,
+											"text": "IPartieMultiJoueurs"
+										},
+										{
+											"_type": "LabelView",
+											"_id": "kmdoL0LZRMK/G2zSWpw1LA==",
+											"_parent": {
+												"$ref": "Yi9GXIygQxSb2GL796y9aA=="
+											},
+											"visible": false,
+											"fillColor": "#FFEBD8",
+											"font": "Arial;13;0",
+											"parentStyle": true,
+											"left": 765,
+											"top": 350,
+											"width": 466,
+											"height": 13,
+											"text": "(from bowling)"
+										},
+										{
+											"_type": "LabelView",
+											"_id": "u8QFjShWQi28cuP9SOmTHw==",
+											"_parent": {
+												"$ref": "Yi9GXIygQxSb2GL796y9aA=="
+											},
+											"visible": false,
+											"fillColor": "#FFEBD8",
+											"font": "Arial;13;0",
+											"parentStyle": true,
+											"left": 765,
+											"top": 350,
+											"width": 466,
+											"height": 13
+										}
+									],
+									"fillColor": "#FFEBD8",
+									"font": "Arial;13;0",
+									"parentStyle": true,
+									"left": 760,
+									"top": 350,
+									"width": 476,
+									"height": 38,
+									"stereotypeLabel": {
+										"$ref": "pMeepZtCQIS7ka/CvPbQyQ=="
+									},
+									"nameLabel": {
+										"$ref": "xCPxVCPAQbmVLRuqr5sE5A=="
+									},
+									"namespaceLabel": {
+										"$ref": "kmdoL0LZRMK/G2zSWpw1LA=="
+									},
+									"propertyLabel": {
+										"$ref": "u8QFjShWQi28cuP9SOmTHw=="
+									}
+								},
+								{
+									"_type": "UMLAttributeCompartmentView",
+									"_id": "GJVTIFJLSryUjnO3aI7p+g==",
+									"_parent": {
+										"$ref": "h07W8AR9Rrut/6kSCDKdUg=="
+									},
+									"model": {
+										"$ref": "vJ7rBAhBRoa6gtMQeEgsKQ=="
+									},
+									"fillColor": "#FFEBD8",
+									"font": "Arial;13;0",
+									"parentStyle": true,
+									"left": 760,
+									"top": 388,
+									"width": 476,
+									"height": 10
+								},
+								{
+									"_type": "UMLOperationCompartmentView",
+									"_id": "S/cyPn1AQU+aXSH5kZ/xMw==",
+									"_parent": {
+										"$ref": "h07W8AR9Rrut/6kSCDKdUg=="
+									},
+									"model": {
+										"$ref": "vJ7rBAhBRoa6gtMQeEgsKQ=="
+									},
+									"subViews": [
+										{
+											"_type": "UMLOperationView",
+											"_id": "9G550voRTb6HgxYst9vOQw==",
+											"_parent": {
+												"$ref": "S/cyPn1AQU+aXSH5kZ/xMw=="
+											},
+											"model": {
+												"$ref": "5iT0YCYwTEC1stWt3lxPGg=="
+											},
+											"fillColor": "#FFEBD8",
+											"font": "Arial;13;0",
+											"parentStyle": true,
+											"left": 765,
+											"top": 403,
+											"width": 466,
+											"height": 13,
+											"text": "+demarreNouvellePartie(nomsDesJoueurs: String[]): String",
+											"horizontalAlignment": 0
+										},
+										{
+											"_type": "UMLOperationView",
+											"_id": "j1x32XFPSaWpurxtOH86LQ==",
+											"_parent": {
+												"$ref": "S/cyPn1AQU+aXSH5kZ/xMw=="
+											},
+											"model": {
+												"$ref": "cXlvgm/DQniFfyHbi3iEig=="
+											},
+											"fillColor": "#FFEBD8",
+											"font": "Arial;13;0",
+											"parentStyle": true,
+											"left": 765,
+											"top": 418,
+											"width": 466,
+											"height": 13,
+											"text": "+enregistreLancer(nombreDeQuillesAbattues: int): String",
+											"horizontalAlignment": 0
+										},
+										{
+											"_type": "UMLOperationView",
+											"_id": "kERLq9B9SXK0n1O64Ien9w==",
+											"_parent": {
+												"$ref": "S/cyPn1AQU+aXSH5kZ/xMw=="
+											},
+											"model": {
+												"$ref": "Gqbe5YNPQZu0LDdjUqfRqQ=="
+											},
+											"fillColor": "#FFEBD8",
+											"font": "Arial;13;0",
+											"parentStyle": true,
+											"left": 765,
+											"top": 433,
+											"width": 466,
+											"height": 13,
+											"text": "+scorePour(nomDuJoueur: String): int",
+											"horizontalAlignment": 0
+										}
+									],
+									"fillColor": "#FFEBD8",
+									"font": "Arial;13;0",
+									"parentStyle": true,
+									"left": 760,
+									"top": 398,
+									"width": 476,
+									"height": 53
+								},
+								{
+									"_type": "UMLReceptionCompartmentView",
+									"_id": "9w//e2hJTZeyX7pVFaEl5A==",
+									"_parent": {
+										"$ref": "h07W8AR9Rrut/6kSCDKdUg=="
+									},
+									"model": {
+										"$ref": "vJ7rBAhBRoa6gtMQeEgsKQ=="
+									},
+									"visible": false,
+									"fillColor": "#FFEBD8",
+									"font": "Arial;13;0",
+									"parentStyle": true,
+									"left": 760,
+									"top": 453,
+									"width": 10,
+									"height": 10
+								},
+								{
+									"_type": "UMLTemplateParameterCompartmentView",
+									"_id": "eNcQPFn2RI+CCyhcN2k7EQ==",
+									"_parent": {
+										"$ref": "h07W8AR9Rrut/6kSCDKdUg=="
+									},
+									"model": {
+										"$ref": "vJ7rBAhBRoa6gtMQeEgsKQ=="
+									},
+									"visible": false,
+									"fillColor": "#FFEBD8",
+									"font": "Arial;13;0",
+									"parentStyle": true,
+									"left": 760,
+									"top": 453,
+									"width": 10,
+									"height": 10
+								}
+							],
+							"containerView": {
+								"$ref": "AAAAAAGTWH5Ec8wxj6w="
+							},
+							"fillColor": "#FFEBD8",
+							"font": "Arial;13;0",
+							"parentStyle": false,
+							"containerChangeable": true,
+							"left": 760,
+							"top": 350,
+							"width": 475,
+							"height": 103,
+							"showProperty": false,
+							"nameCompartment": {
+								"$ref": "Yi9GXIygQxSb2GL796y9aA=="
+							},
+							"attributeCompartment": {
+								"$ref": "GJVTIFJLSryUjnO3aI7p+g=="
+							},
+							"operationCompartment": {
+								"$ref": "S/cyPn1AQU+aXSH5kZ/xMw=="
+							},
+							"receptionCompartment": {
+								"$ref": "9w//e2hJTZeyX7pVFaEl5A=="
+							},
+							"templateParameterCompartment": {
+								"$ref": "eNcQPFn2RI+CCyhcN2k7EQ=="
+							}
 						}
 					]
 				},
@@ -3255,26 +4247,297 @@
 									"isStatic": true
 								}
 							]
+						},
+						{
+							"_type": "UMLClass",
+							"_id": "zphmVi3iSu2zK+eYEA70Vw==",
+							"_parent": {
+								"$ref": "AAAAAAGTWH5Ec8wvUKY="
+							},
+							"name": "PartieMultiJoueurs",
+							"ownedElements": [
+								{
+									"_type": "UMLAssociation",
+									"_id": "7SZO8OxvRPWNlcWwno11mA==",
+									"_parent": {
+										"$ref": "zphmVi3iSu2zK+eYEA70Vw=="
+									},
+									"end1": {
+										"_type": "UMLAssociationEnd",
+										"_id": "G/HT68/cSRK2McA0hVC1nw==",
+										"_parent": {
+											"$ref": "7SZO8OxvRPWNlcWwno11mA=="
+										},
+										"reference": {
+											"$ref": "zphmVi3iSu2zK+eYEA70Vw=="
+										},
+										"aggregation": "composite",
+										"multiplicity": "1"
+									},
+									"end2": {
+										"_type": "UMLAssociationEnd",
+										"_id": "2T16AGMpSdi6p3zTcvX9cA==",
+										"_parent": {
+											"$ref": "7SZO8OxvRPWNlcWwno11mA=="
+										},
+										"reference": {
+											"$ref": "AAAAAAGL3hL1k1wNJJg="
+										},
+										"navigable": "navigable",
+										"multiplicity": "0..*"
+									}
+								},
+								{
+									"_type": "UMLInterfaceRealization",
+									"_id": "ts4pcqzoRGm0AH22udNMcg==",
+									"_parent": {
+										"$ref": "zphmVi3iSu2zK+eYEA70Vw=="
+									},
+									"source": {
+										"$ref": "zphmVi3iSu2zK+eYEA70Vw=="
+									},
+									"target": {
+										"$ref": "vJ7rBAhBRoa6gtMQeEgsKQ=="
+									}
+								}
+							],
+							"attributes": [
+								{
+									"_type": "UMLAttribute",
+									"_id": "WqhB6e5vRnG4Fbg9PcHxBw==",
+									"_parent": {
+										"$ref": "zphmVi3iSu2zK+eYEA70Vw=="
+									},
+									"name": "nomsDesJoueurs",
+									"visibility": "private",
+									"type": "String[]"
+								},
+								{
+									"_type": "UMLAttribute",
+									"_id": "p7qXFgi6RbK62dCB5gw/pA==",
+									"_parent": {
+										"$ref": "zphmVi3iSu2zK+eYEA70Vw=="
+									},
+									"name": "parties",
+									"visibility": "private",
+									"type": "List<PartieMonoJoueur>"
+								},
+								{
+									"_type": "UMLAttribute",
+									"_id": "QKpVFJXZRhSSqS1a35LVqg==",
+									"_parent": {
+										"$ref": "zphmVi3iSu2zK+eYEA70Vw=="
+									},
+									"name": "indiceJoueurCourant",
+									"visibility": "private",
+									"type": "int"
+								}
+							],
+							"operations": [
+								{
+									"_type": "UMLOperation",
+									"_id": "hlmaLrnuTqeRvp8K0M80NQ==",
+									"_parent": {
+										"$ref": "zphmVi3iSu2zK+eYEA70Vw=="
+									},
+									"name": "demarreNouvellePartie",
+									"parameters": [
+										{
+											"_type": "UMLParameter",
+											"_id": "UdvP6PUuRdK3l2xPj5liGw==",
+											"_parent": {
+												"$ref": "hlmaLrnuTqeRvp8K0M80NQ=="
+											},
+											"name": "nomsDesJoueurs",
+											"type": "String[]"
+										},
+										{
+											"_type": "UMLParameter",
+											"_id": "zzyxtrdpRyaKm40hx3cIDQ==",
+											"_parent": {
+												"$ref": "hlmaLrnuTqeRvp8K0M80NQ=="
+											},
+											"type": "String",
+											"direction": "return"
+										}
+									]
+								},
+								{
+									"_type": "UMLOperation",
+									"_id": "RsL2n62nQWOqDVXn4I8OqQ==",
+									"_parent": {
+										"$ref": "zphmVi3iSu2zK+eYEA70Vw=="
+									},
+									"name": "enregistreLancer",
+									"parameters": [
+										{
+											"_type": "UMLParameter",
+											"_id": "3wQVWM2YSxu/IsAwVMNiwg==",
+											"_parent": {
+												"$ref": "RsL2n62nQWOqDVXn4I8OqQ=="
+											},
+											"name": "nombreDeQuillesAbattues",
+											"type": "int"
+										},
+										{
+											"_type": "UMLParameter",
+											"_id": "oKt1RFAiSQ2M0e85ywb5Zw==",
+											"_parent": {
+												"$ref": "RsL2n62nQWOqDVXn4I8OqQ=="
+											},
+											"type": "String",
+											"direction": "return"
+										}
+									]
+								},
+								{
+									"_type": "UMLOperation",
+									"_id": "dauMqOvSTaeGFl+xLlQqVA==",
+									"_parent": {
+										"$ref": "zphmVi3iSu2zK+eYEA70Vw=="
+									},
+									"name": "scorePour",
+									"parameters": [
+										{
+											"_type": "UMLParameter",
+											"_id": "8KqjMMjSSwmBV1dLh4Eeow==",
+											"_parent": {
+												"$ref": "dauMqOvSTaeGFl+xLlQqVA=="
+											},
+											"name": "nomDuJoueur",
+											"type": "String"
+										},
+										{
+											"_type": "UMLParameter",
+											"_id": "SqEDV1PITwGu+WjJmZBm0A==",
+											"_parent": {
+												"$ref": "dauMqOvSTaeGFl+xLlQqVA=="
+											},
+											"type": "int",
+											"direction": "return"
+										}
+									]
+								},
+								{
+									"_type": "UMLOperation",
+									"_id": "HTZbX9zTTn6lUEtcZUU/zA==",
+									"_parent": {
+										"$ref": "zphmVi3iSu2zK+eYEA70Vw=="
+									},
+									"name": "prochainTir",
+									"visibility": "private",
+									"parameters": [
+										{
+											"_type": "UMLParameter",
+											"_id": "uPff3fj/SUyEsxW6btL2Bg==",
+											"_parent": {
+												"$ref": "HTZbX9zTTn6lUEtcZUU/zA=="
+											},
+											"type": "String",
+											"direction": "return"
+										}
+									]
+								}
+							]
+						},
+						{
+							"_type": "UMLInterface",
+							"_id": "vJ7rBAhBRoa6gtMQeEgsKQ==",
+							"_parent": {
+								"$ref": "AAAAAAGTWH5Ec8wvUKY="
+							},
+							"name": "IPartieMultiJoueurs",
+							"operations": [
+								{
+									"_type": "UMLOperation",
+									"_id": "5iT0YCYwTEC1stWt3lxPGg==",
+									"_parent": {
+										"$ref": "vJ7rBAhBRoa6gtMQeEgsKQ=="
+									},
+									"name": "demarreNouvellePartie",
+									"parameters": [
+										{
+											"_type": "UMLParameter",
+											"_id": "+L5/Ta65SGmfVJ7HOfuIuw==",
+											"_parent": {
+												"$ref": "5iT0YCYwTEC1stWt3lxPGg=="
+											},
+											"name": "nomsDesJoueurs",
+											"type": "String[]"
+										},
+										{
+											"_type": "UMLParameter",
+											"_id": "3kWLg57bQYmWUjKFrbe7XQ==",
+											"_parent": {
+												"$ref": "5iT0YCYwTEC1stWt3lxPGg=="
+											},
+											"type": "String",
+											"direction": "return"
+										}
+									]
+								},
+								{
+									"_type": "UMLOperation",
+									"_id": "cXlvgm/DQniFfyHbi3iEig==",
+									"_parent": {
+										"$ref": "vJ7rBAhBRoa6gtMQeEgsKQ=="
+									},
+									"name": "enregistreLancer",
+									"parameters": [
+										{
+											"_type": "UMLParameter",
+											"_id": "tvGwP9x9SeuswFiCnFKvKA==",
+											"_parent": {
+												"$ref": "cXlvgm/DQniFfyHbi3iEig=="
+											},
+											"name": "nombreDeQuillesAbattues",
+											"type": "int"
+										},
+										{
+											"_type": "UMLParameter",
+											"_id": "OLCqzIt9SjmlEfKzwTwQIw==",
+											"_parent": {
+												"$ref": "cXlvgm/DQniFfyHbi3iEig=="
+											},
+											"type": "String",
+											"direction": "return"
+										}
+									]
+								},
+								{
+									"_type": "UMLOperation",
+									"_id": "Gqbe5YNPQZu0LDdjUqfRqQ==",
+									"_parent": {
+										"$ref": "vJ7rBAhBRoa6gtMQeEgsKQ=="
+									},
+									"name": "scorePour",
+									"parameters": [
+										{
+											"_type": "UMLParameter",
+											"_id": "wbkGwZ6QTV2eBPl0RYuN1w==",
+											"_parent": {
+												"$ref": "Gqbe5YNPQZu0LDdjUqfRqQ=="
+											},
+											"name": "nomDuJoueur",
+											"type": "String"
+										},
+										{
+											"_type": "UMLParameter",
+											"_id": "E1nbAn5dSK2b1BeVrNoeLg==",
+											"_parent": {
+												"$ref": "Gqbe5YNPQZu0LDdjUqfRqQ=="
+											},
+											"type": "int",
+											"direction": "return"
+										}
+									]
+								}
+							]
 						}
 					]
-				},
-				{
-					"_type": "UMLClass",
-					"_id": "AAAAAAGL3hQd3F0CCrI=",
-					"_parent": {
-						"$ref": "AAAAAAFF+qBWK6M3Z8Y="
-					},
-					"name": "Class1"
-				},
-				{
-					"_type": "UMLPackage",
-					"_id": "AAAAAAGL3jVisgI+e34=",
-					"_parent": {
-						"$ref": "AAAAAAFF+qBWK6M3Z8Y="
-					},
-					"name": "bowling"
 				}
 			]
 		}
-	]
+	],
+	"documentVersion": 1
 }
